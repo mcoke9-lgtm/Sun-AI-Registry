@@ -1,8 +1,8 @@
 # Candidate Outreach Register
 
-**Status:** Initial candidate set identified; no invitations sent; no organizations have accepted participation.
+**Current status (2026-12-03):** Routing inquiries sent to OpenAI and Anthropic. An introduction inquiry to the Global Network Initiative (GNI) has also been sent as an intermediary route toward Meta. No AI organization has authorized participation.
 
-This is a planning record for possible outreach. Inclusion here is not an endorsement, partnership, invitation, consent, or claim that an organization participates in the Sun AI Registry.
+This is a planning and provenance record. Inclusion is not an endorsement, partnership, invitation, consent, or claim that an organization participates in the Sun AI Registry.
 
 ## Selection purpose
 
@@ -21,9 +21,9 @@ The initial set should not define the limits of the registry. Smaller developers
 
 | Candidate organization | Example AI systems / families | Outreach priority | Reason for considering | Current status |
 |---|---|---:|---|---|
-| OpenAI | ChatGPT and GPT models | 1 | Direct opportunity to test reporting with a major AI developer and consumer-facing system provider. | Identified; not contacted |
-| Anthropic | Claude | 1 | Useful comparison in model development, deployment, and public reporting practices. | Identified; not contacted |
-| Meta | Meta AI and Llama | 1 | Connects to the earlier investigation of platform value, creators, publishers, infrastructure, and African communities. | Identified; not contacted |
+| OpenAI | ChatGPT and GPT models | 1 | Direct opportunity to test reporting with a major AI developer and consumer-facing system provider. | Routing inquiry sent; response not yet recorded |
+| Anthropic | Claude | 1 | Useful comparison in model development, deployment, and public reporting practices. | Routing inquiry sent; response not yet recorded |
+| Meta | Meta AI and Llama | 1 | Connects to the earlier investigation of platform value, creators, publishers, infrastructure, and African communities. | Direct contact route unresolved; GNI introduction inquiry sent |
 | Google | Gemini and Gemma | 2 | Adds a major consumer and model ecosystem, including deployed and openly available models. | Identified; not contacted |
 | Microsoft | Copilot and relevant AI services | 2 | Important example of a product and infrastructure ecosystem that may include models developed by other organizations. | Identified; not contacted |
 | xAI | Grok | 2 | Broadens the set of major model developers and platform relationships. | Identified; not contacted |
@@ -44,8 +44,9 @@ System names are examples for scoping outreach, not an exhaustive inventory of e
 
 - **Identified:** candidate selected for consideration.
 - **Contact route researched:** a suitable public contact route has been checked.
+- **Routing inquiry sent:** an inquiry has been sent asking for the appropriate contact or team; this is not necessarily a formal participation invitation.
 - **Invitation drafted:** text prepared but not sent.
-- **Invitation sent:** delivery action completed and recorded.
+- **Invitation sent:** participation invitation sent through an appropriate route.
 - **Response received:** attributable response received.
 - **Participation authorized:** scope and authority documented.
 - **Participating:** public record and registry entry established under the governance rules.
@@ -55,18 +56,33 @@ System names are examples for scoping outreach, not an exhaustive inventory of e
 
 The proposed first outreach group is OpenAI, Anthropic, and Meta. This is a proposed sequence for learning and comparison, not a statement of special status or presumed willingness. The same participation requirements apply to every organization.
 
+## Intermediary route: Meta
+
+The Global Network Initiative (GNI) is being approached as a possible intermediary to ask for guidance or an introduction to an appropriate Meta contact. GNI is not being represented as a participant, sponsor, or endorser of the Sun AI Registry, and it cannot speak for Meta.
+
 ## Safeguards
 
 - No organization is represented as a participant based solely on being named here.
-- No invitation is considered sent until an actual, authorized sending action occurs.
+- A routing inquiry is not described as a formal participation invitation unless its content and route support that description.
+- No organization is considered contacted until an actual sending action occurs and is recorded.
 - No AI-generated estimate is treated as an organization's financial disclosure.
 - No public-benefit claim is treated as verified without evidence and a defined verification scope.
 - Preserve this history through dated updates; do not silently overwrite earlier statuses.
 
-## Checkpoint — 2026-12-03
+## Checkpoint — 2026-12-03 (initial planning snapshot)
 
 - Candidate shortlist: **identified**.
 - Common invitation: **drafted separately for review**.
-- Candidate organizations contacted: **none recorded**.
+- Candidate organizations contacted: **none recorded at this checkpoint**.
+- Participation authorizations: **none recorded**.
+- Participating AI systems: **zero recorded**.
+
+## Checkpoint — 2026-12-03 (outreach update)
+
+- OpenAI: **routing inquiry sent** to econresearch@openai.com. This asks for an appropriate current contact; it is not evidence of participation or acceptance.
+- Anthropic: **routing inquiry sent** to transparency@anthropic.com. This asks for an appropriate team; it is not evidence of participation or acceptance.
+- GNI: **introduction inquiry sent** to info@globalnetworkinitiative.org, seeking guidance on a possible introduction to Meta's Global Affairs or Public Policy teams. User confirmed the email was sent.
+- Meta: **not directly contacted**; suitable direct public contact route remains unresolved.
+- Responses received: **none recorded**.
 - Participation authorizations: **none recorded**.
 - Participating AI systems: **zero recorded**.
