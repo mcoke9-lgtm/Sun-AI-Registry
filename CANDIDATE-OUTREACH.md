@@ -1,0 +1,72 @@
+# Candidate Outreach Register
+
+**Status:** Initial candidate set identified; no invitations sent; no organizations have accepted participation.
+
+This is a planning record for possible outreach. Inclusion here is not an endorsement, partnership, invitation, consent, or claim that an organization participates in the Sun AI Registry.
+
+## Selection purpose
+
+Identify a diverse first group of AI-system organizations whose participation could help test whether a common, evidence-aware reporting standard can make economic value flows and public-benefit outcomes more visible.
+
+Selection should consider:
+- Reach and significance of the AI systems.
+- Diversity of organizational and governance models.
+- Relevance to questions of labor, creators, publishers, infrastructure, resources, and public value.
+- Capacity to publish attributable, auditable information.
+- Opportunity to learn from different deployment and access models.
+
+The initial set should not define the limits of the registry. Smaller developers, open-model projects, research institutions, and community-governed systems should also be considered.
+
+## Initial candidate set
+
+| Candidate organization | Example AI systems / families | Outreach priority | Reason for considering | Current status |
+|---|---|---:|---|---|
+| OpenAI | ChatGPT and GPT models | 1 | Direct opportunity to test reporting with a major AI developer and consumer-facing system provider. | Identified; not contacted |
+| Anthropic | Claude | 1 | Useful comparison in model development, deployment, and public reporting practices. | Identified; not contacted |
+| Meta | Meta AI and Llama | 1 | Connects to the earlier investigation of platform value, creators, publishers, infrastructure, and African communities. | Identified; not contacted |
+| Google | Gemini and Gemma | 2 | Adds a major consumer and model ecosystem, including deployed and openly available models. | Identified; not contacted |
+| Microsoft | Copilot and relevant AI services | 2 | Important example of a product and infrastructure ecosystem that may include models developed by other organizations. | Identified; not contacted |
+| xAI | Grok | 2 | Broadens the set of major model developers and platform relationships. | Identified; not contacted |
+| Mistral AI | Mistral model family | 2 | Adds a European developer and a different market and deployment context. | Identified; not contacted |
+
+System names are examples for scoping outreach, not an exhaustive inventory of each organization's products or a claim that each product is independently governed.
+
+## Outreach sequence
+
+1. Prepare one common invitation and tailor only the addressee and factual system references.
+2. Identify an appropriate public organizational contact or authorized role.
+3. Send only after the sender and channel are confirmed.
+4. Record the date, recipient role, delivery evidence, response, and any authorization.
+5. Do not list an organization or system as participating without affirmative, attributable authorization.
+6. If an organization declines or does not respond, record that accurately without implying endorsement or consent.
+
+## Status vocabulary
+
+- **Identified:** candidate selected for consideration.
+- **Contact route researched:** a suitable public contact route has been checked.
+- **Invitation drafted:** text prepared but not sent.
+- **Invitation sent:** delivery action completed and recorded.
+- **Response received:** attributable response received.
+- **Participation authorized:** scope and authority documented.
+- **Participating:** public record and registry entry established under the governance rules.
+- **Declined / no response / paused / withdrawn:** record the actual outcome and date.
+
+## First outreach group
+
+The proposed first outreach group is OpenAI, Anthropic, and Meta. This is a proposed sequence for learning and comparison, not a statement of special status or presumed willingness. The same participation requirements apply to every organization.
+
+## Safeguards
+
+- No organization is represented as a participant based solely on being named here.
+- No invitation is considered sent until an actual, authorized sending action occurs.
+- No AI-generated estimate is treated as an organization's financial disclosure.
+- No public-benefit claim is treated as verified without evidence and a defined verification scope.
+- Preserve this history through dated updates; do not silently overwrite earlier statuses.
+
+## Checkpoint — 2026-12-03
+
+- Candidate shortlist: **identified**.
+- Common invitation: **drafted separately for review**.
+- Candidate organizations contacted: **none recorded**.
+- Participation authorizations: **none recorded**.
+- Participating AI systems: **zero recorded**.
