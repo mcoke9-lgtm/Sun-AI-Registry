@@ -1,6 +1,6 @@
 # Candidate Outreach Register
 
-**Current status (2026-12-03):** Routing inquiries sent to OpenAI and Anthropic. An introduction inquiry to the Global Network Initiative (GNI) has also been sent as an intermediary route toward Meta. No AI organization has authorized participation.
+**Current status (2026-12-03):** Routing inquiries sent to OpenAI, Anthropic, and xAI. An introduction inquiry to the Global Network Initiative (GNI) has also been sent as an intermediary route toward Meta. No AI organization has authorized participation.
 
 This is a planning and provenance record. Inclusion is not an endorsement, partnership, invitation, consent, or claim that an organization participates in the Sun AI Registry.
 
@@ -24,7 +24,7 @@ The initial set should not define the limits of the registry. Smaller developers
 | OpenAI | ChatGPT and GPT models | 1 | Direct opportunity to test reporting with a major AI developer and consumer-facing system provider. | Routing inquiry sent; response not yet recorded |
 | Anthropic | Claude | 1 | Useful comparison in model development, deployment, and public reporting practices. | Routing inquiry sent; response not yet recorded |
 | Meta | Meta AI and Llama | 1 | Connects to the earlier investigation of platform value, creators, publishers, infrastructure, and African communities. | Direct contact route unresolved; GNI introduction inquiry sent |
-| xAI | Grok | 1 | Adds another major AI developer and platform relationship to the initial comparison group. | Identified; not contacted |
+| xAI | Grok | 1 | Adds another major AI developer and platform relationship to the initial comparison group. | Routing inquiry sent to global-government@x.ai; response not yet recorded |
 | Google | Gemini and Gemma | 2 | Adds a major consumer and model ecosystem, including deployed and openly available models. | Identified; not contacted |
 | Microsoft | Copilot and relevant AI services | 2 | Important example of a product and infrastructure ecosystem that may include models developed by other organizations. | Identified; not contacted |
 | Mistral AI | Mistral model family | 2 | Adds a European developer and a different market and deployment context. | Identified; not contacted |
@@ -92,5 +92,16 @@ The Global Network Initiative (GNI) is being approached as a possible intermedia
 - Earlier proposed first outreach group: **OpenAI, Anthropic, and Meta**.
 - User requested that **xAI** also be included.
 - Current proposed first outreach group: **OpenAI, Anthropic, Meta, and xAI**.
-- xAI status: **identified; not contacted**.
+- xAI status at this checkpoint: **identified; not contacted**.
 - This is a change to the proposed outreach scope only. It does not record an invitation, contact, response, or participation by xAI.
+
+## Checkpoint — 2026-12-03 (xAI routing inquiry sent)
+
+- xAI: **routing inquiry sent** to **global-government@x.ai**.
+- Subject: **Routing inquiry: independent Sun AI Registry initiative**.
+- Purpose: request routing to the appropriate Global Government Affairs, Public Policy, or external-engagement contact.
+- Channel: email sent through Outlook; sending action returned success.
+- Classification: noncommercial routing inquiry, not a formal participation invitation.
+- Response: **not yet recorded**.
+- Participation authorization: **not established**.
+- The earlier checkpoint stating that xAI had not been contacted is retained as an accurate historical snapshot; this entry records the subsequent action.
