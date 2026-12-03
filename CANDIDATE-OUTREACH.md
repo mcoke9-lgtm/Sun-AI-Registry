@@ -24,9 +24,9 @@ The initial set should not define the limits of the registry. Smaller developers
 | OpenAI | ChatGPT and GPT models | 1 | Direct opportunity to test reporting with a major AI developer and consumer-facing system provider. | Routing inquiry sent; response not yet recorded |
 | Anthropic | Claude | 1 | Useful comparison in model development, deployment, and public reporting practices. | Routing inquiry sent; response not yet recorded |
 | Meta | Meta AI and Llama | 1 | Connects to the earlier investigation of platform value, creators, publishers, infrastructure, and African communities. | Direct contact route unresolved; GNI introduction inquiry sent |
+| xAI | Grok | 1 | Adds another major AI developer and platform relationship to the initial comparison group. | Identified; not contacted |
 | Google | Gemini and Gemma | 2 | Adds a major consumer and model ecosystem, including deployed and openly available models. | Identified; not contacted |
 | Microsoft | Copilot and relevant AI services | 2 | Important example of a product and infrastructure ecosystem that may include models developed by other organizations. | Identified; not contacted |
-| xAI | Grok | 2 | Broadens the set of major model developers and platform relationships. | Identified; not contacted |
 | Mistral AI | Mistral model family | 2 | Adds a European developer and a different market and deployment context. | Identified; not contacted |
 
 System names are examples for scoping outreach, not an exhaustive inventory of each organization's products or a claim that each product is independently governed.
@@ -54,7 +54,7 @@ System names are examples for scoping outreach, not an exhaustive inventory of e
 
 ## First outreach group
 
-The proposed first outreach group is OpenAI, Anthropic, and Meta. This is a proposed sequence for learning and comparison, not a statement of special status or presumed willingness. The same participation requirements apply to every organization.
+The current proposed first outreach group is **OpenAI, Anthropic, Meta, and xAI**. This is a proposed sequence for learning and comparison, not a statement of special status or presumed willingness. The same participation requirements apply to every organization.
 
 ## Intermediary route: Meta
 
@@ -86,3 +86,11 @@ The Global Network Initiative (GNI) is being approached as a possible intermedia
 - Responses received: **none recorded**.
 - Participation authorizations: **none recorded**.
 - Participating AI systems: **zero recorded**.
+
+## Checkpoint — 2026-12-03 (initial group expanded)
+
+- Earlier proposed first outreach group: **OpenAI, Anthropic, and Meta**.
+- User requested that **xAI** also be included.
+- Current proposed first outreach group: **OpenAI, Anthropic, Meta, and xAI**.
+- xAI status: **identified; not contacted**.
+- This is a change to the proposed outreach scope only. It does not record an invitation, contact, response, or participation by xAI.
